@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Codante Vagas 🚀
 
-## Getting Started
+Este é o repositório do projeto **Codante Vagas**, desenvolvido durante um workshop da [Codante](https://codante.io). O projeto é um painel de vagas de emprego (Job Board) moderno e responsivo, construído com as melhores e mais recentes tecnologias do ecossistema React e Next.js.
 
-First, run the development server:
+## 💻 Sobre o Projeto
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+O Codante Vagas permite que os usuários visualizem uma lista de vagas disponíveis, vejam os detalhes de cada vaga específica e cadastrem novas vagas. Ele também suporta a exclusão de vagas. Toda a comunicação de dados é feita consumindo a API pública da Codante para o Job Board.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### ✨ Funcionalidades
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Listagem de Vagas:** Exibe as vagas de emprego disponíveis buscando os dados da API.
+- **Detalhes da Vaga:** Uma página dedicada com informações completas sobre uma vaga selecionada.
+- **Cadastro de Vagas:** Formulário para criação de novas vagas utilizando **Server Actions** do Next.js.
+- **Exclusão de Vagas:** Opção para remover vagas do painel.
+- **UI Moderna:** Interface construída com componentes acessíveis e um design system sólido.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tecnologias Utilizadas
 
-## Learn More
+Este projeto foi construído utilizando as seguintes tecnologias:
 
-To learn more about Next.js, take a look at the following resources:
+- **[Next.js](https://nextjs.org/):** Framework React com App Router, utilizando Server Components e Server Actions.
+- **[React](https://react.dev/):** Biblioteca para construção de interfaces de usuário.
+- **[TypeScript](https://www.typescriptlang.org/):** Adicionando tipagem estática ao JavaScript.
+- **[Tailwind CSS (v4)](https://tailwindcss.com/):** Framework CSS utilitário para estilização ágil e moderna.
+- **[Shadcn/ui](https://ui.shadcn.com/):** Componentes de interface acessíveis e customizáveis.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Como executar o projeto
 
-## Deploy on Vercel
+### Pré-requisitos
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Antes de começar, você vai precisar ter instalado em sua máquina as seguintes ferramentas:
+- [Git](https://git-scm.com)
+- [Node.js](https://nodejs.org/en/) (versão 18.17 ou superior)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Passos
+
+1. Clone este repositório:
+   ```bash
+   git clone <URL-DO-SEU-REPOSITORIO>
+   ```
+
+2. Acesse a pasta do projeto no terminal:
+   ```bash
+   cd codante-vagas
+   ```
+
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+4. Execute a aplicação em modo de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+
+5. Abra [http://localhost:3000](http://localhost:3000) no seu navegador para ver a aplicação rodando.
+
+## 📝 Aprendizados do Workshop
+
+Este projeto serviu como base para aprofundar conhecimentos em:
+- Arquitetura do **Next.js App Router**.
+- Criação e consumo de APIs com **Server Components**.
+- Mutação de dados diretamente no servidor usando **Server Actions**.
+- Padronização visual e produtividade usando **Tailwind CSS** e **Shadcn/ui**.
+- Estruturação limpa do histórico do Git em features e refatorações lógicas.
+
+---
