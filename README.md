@@ -37,7 +37,7 @@ Antes de começar, você vai precisar ter instalado em sua máquina as seguintes
 
 1. Clone este repositório:
    ```bash
-   git clone <URL-DO-SEU-REPOSITORIO>
+   git clone https://github.com/gabrieltomazi/codante-vagas
    ```
 
 2. Acesse a pasta do projeto no terminal:
