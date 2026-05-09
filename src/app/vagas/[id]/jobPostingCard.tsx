@@ -9,6 +9,7 @@ import Link from "next/link";
 import { Job } from "@/lib/types";
 import { deleteJob } from "@/lib/actions";
 import { useActionState } from "react";
+import { JobDialog } from "./jobDialog";
 
 export default function JobPostingCard({ job }: { job: Job }) {
 
@@ -30,18 +31,22 @@ export default function JobPostingCard({ job }: { job: Job }) {
               </Link>
             </p>
           </div>
-          <form action={deleteJobAction}>
-            <input
-              type="hidden"
-              name="jobId"
-              value={job.id} />
-            <Button
-              className="cursor-pointer"
-              variant="destructive"
-            >
-              {pending ? "Apagando..." : "Apagar Vaga"}
-            </Button>
-          </form>
+          <div className="flex items-center gap-2">
+            <JobDialog job={job} />
+            <form action={deleteJobAction}>
+              <input
+                type="hidden"
+                name="jobId"
+                value={job.id} />
+
+              <Button
+                className="cursor-pointer"
+                variant="destructive"
+              >
+                {pending ? "Apagando..." : "Apagar vaga"}
+              </Button>
+            </form>
+          </div>
         </div>
       </CardHeader>
 
@@ -76,7 +81,7 @@ export default function JobPostingCard({ job }: { job: Job }) {
 
         <section>
           <h2 className="mb-4 text-xl font-semibold">Descrição da Vaga</h2>
-          <p className="text-muted-foreground leading-relaxed">
+          <p className="text-muted-foreground leading-relaxed whitespace-pre-wrap">
             {job.description}
           </p>
         </section>
@@ -85,7 +90,7 @@ export default function JobPostingCard({ job }: { job: Job }) {
 
         <section>
           <h2 className="mb-4 text-xl font-semibold">Requisitos</h2>
-          <p className="text-muted-foreground">{job.requirements}</p>
+          <p className="text-muted-foreground whitespace-pre-wrap">{job.requirements}</p>
         </section>
       </CardContent>
     </Card >

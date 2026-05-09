@@ -2,7 +2,6 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JobPostingCard from "./jobPostingCard";
-import { Job } from "@/lib/types";
 
 async function fetchJob(jobId: string) {
   const res = await fetch(`https://apis.codante.io/api/job-board/jobs/${jobId}`, {
@@ -29,9 +28,7 @@ export default async function VagaIndividual({
   const job = await fetchJob(jobId)
 
   if (!job) {
-
     notFound()
-
   }
 
 
